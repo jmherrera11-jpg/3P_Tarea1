@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Expediente: Phishing — Campaña de Ciberseguridad</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header class="hero">
+  <!-- VIDEO: cabecera corta, sin autoplay con sonido -->
+  <video id="heroVideo" src="video/intro.mp4" poster="img/poster.webp" muted loop playsinline></video>
+  <div class="hero-content">
+    <span class="stamp">CONFIDENCIAL</span>
+    <div class="eyebrow">Expediente 04 · Ciberseguridad</div>
+    <h1>Phishing: la amenaza que se disfraza de confianza</h1>
+  </div>
+  <div class="video-controls">
+    <button id="playVideoBtn" class="ghost">▶ Reproducir con audio</button>
+  </div>
+</header>
+
+<section class="reveal">
+  <div class="eyebrow">Introducción</div>
+  <h2>¿Qué es el phishing?</h2>
+  <p>El phishing es una técnica de ingeniería social que suplanta la identidad de una entidad confiable
+     —un banco, una empresa, un contacto— para robar credenciales, datos financieros o instalar malware.
+     No ataca a la máquina: ataca la confianza de la persona que la usa.</p>
+</section>
+
+<section class="reveal">
+  <div class="eyebrow">Evidencia visual</div>
+  <h2>Recursos de la campaña</h2>
+  <div class="gallery">
+    <figure>
+      <img src="img/correo-sospechoso.webp" alt="Ejemplo de correo de phishing">
+      <figcaption>Fig. 01 — Correo fraudulento típico</figcaption>
+    </figure>
+    <figure>
+      <img src="img/candado-navegador.webp" alt="Barra de navegador mostrando candado de seguridad">
+      <figcaption>Fig. 02 — Verificación de conexión segura</figcaption>
+    </figure>
+    <figure>
+      <!-- SVG vectorial propio como tercer recurso visual -->
+      <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" style="background:#0B0F14">
+        <rect x="30" y="45" width="40" height="30" rx="4" fill="#F5A623"/>
+        <path d="M35 45 V32 a15 15 0 0 1 30 0 v13" stroke="#EDEAE0" stroke-width="5" fill="none"/>
+        <circle cx="50" cy="60" r="5" fill="#0B0F14"/>
+      </svg>
+      <figcaption>Fig. 03 — Ícono vectorial: protección de datos</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="eyebrow">Analiza la evidencia</div>
+  <h2>Encuentra las señales de alerta</h2>
+  <p>Pasa el cursor sobre los puntos marcados en la imagen para descubrir por qué este correo es fraudulento.</p>
+  <div class="evidence">
+    <img src="img/correo-sospechoso.webp" alt="Correo de phishing con zonas marcadas">
+    <div class="hotspot" style="top:15%; left:20%;">1
+      <div class="tip">El dominio del remitente no coincide con el oficial de la entidad.</div>
+    </div>
+    <div class="hotspot" style="top:40%; left:60%;">2
+      <div class="tip">Genera urgencia artificial: "tu cuenta será bloqueada en 24h".</div>
+    </div>
+    <div class="hotspot" style="top:70%; left:35%;">3
+      <div class="tip">El enlace, al pasar el cursor, apunta a un dominio distinto.</div>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="eyebrow">Refuerzo auditivo</div>
+  <h2>Narración del caso</h2>
+  <p>Escucha el resumen del caso mientras exploras el resto del expediente.</p>
+  <div class="player">
+    <button id="playPauseBtn">▶</button>
+    <div class="bar" id="progressBar"><div class="fill" id="progressFill"></div></div>
+    <button id="muteBtn">🔊</button>
+  </div>
+  <audio id="narration" src="audio/narracion.mp3" preload="none"></audio>
+</section>
+
+<section class="reveal">
+  <div class="eyebrow">Pon a prueba tus reflejos</div>
+  <h2>¿Reportarías este mensaje?</h2>
+  <p>Cada clic reproduce una señal sonora de confirmación (generada por Web Audio API, sin archivos externos).</p>
+  <button id="reportBtn">🚩 Reportar como phishing</button>
+  <button id="trustBtn" class="ghost">✅ Confío en este mensaje</button>
+</section>
+
+<footer>
+  Campaña de Concienciación en Ciberseguridad — Tarea 1, 3er Parcial
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
